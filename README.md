@@ -23,5 +23,17 @@ Computer Science graduate from BRAC University, interested in building practical
 
 ## Research
 
-- Undergraduate thesis: Brain MRI Analysis with Vision-Language Models, BRAC University (2026)
-- Faculty-supervised research: YouTube Recommendation Algorithms (2026)
+**Uncertainty-Aware Brain Tumor Segmentation in 3D MRI** — Undergraduate thesis, BRAC University (2026)\
+A lightweight semi-supervised framework for segmenting brain tumors in multimodal 3D MRI: a frozen Monte Carlo dropout "supervisor" generates pseudo-labels and voxel-level reliability maps offline, guiding a compact 3D U-Net (614K parameters) through reliability-weighted training. With only a 20% label budget across 1,735 cases (BraTS 2021 + MSD), it reached 0.887 Dice — beating supervised and hard pseudo-labeling baselines — while staying deployable in low-resource clinical settings.\
+*Deep Learning · Computer Vision · Semi-Supervised Learning · Bayesian Uncertainty · Healthcare AI*
+
+**Platform-Mediated Religious Authority in Bangladesh's Islamic YouTube Ecology: A 20-Channel Pilot** — BRAC University Silver Jubilee Research Conference 2026\
+Presenter: Dr. Moiyen Zalal Chowdhury · Co-author: Mahinoor Rahman\
+A computational social science pilot mapping how YouTube's platform infrastructure reshapes religious authority: a census-like study of 20 Islamic channels (72M+ subscriptions, 15.6B historical views) with 100 videos coded for authority signals and packaging, showing how sermons are captured, repackaged, and recirculated by recommendation systems — and how audiences try to "cultivate" their algorithmic feeds.\
+*Data Science · Recommender Systems · Algorithm Auditing · NLP · HCI · AI Ethics*
+
+### Mentors & Supervisors
+
+- **Dr. Moiyen Zalal Chowdhury** — Assistant Professor of Anthropology, BRAC University (research teacher & mentor)
+- **Md. Tanzim Reza** — Senior Lecturer, CSE, BRAC University (thesis supervisor)
+- **Md. Golam Rabiul Alam** — Professor, CSE, BRAC University (thesis supervisor)
